@@ -1,0 +1,16 @@
+{
+  "name": "Wanka Elements",
+  "short_name": "Wanka",
+  "description": "Sistemas autosuficientes de energía y agua para proyectos donde no llega la red.",
+  "lang": "es-CL",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F3EEE6",
+  "theme_color": "#111315",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "/icon-maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}

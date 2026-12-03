@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="es-CL">
+  <head><meta name="robots" content="noindex, nofollow">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Wanka Elements | Energía solar, eólica, agua y biomasa off-grid en Chile</title>
+    <meta
+      name="description"
+      content="Diseñamos sistemas autosuficientes de energía y agua para proyectos donde no llega la red. Solar, eólica, agua sin cloro y biomasa. Evaluación de factibilidad sin costo."
+    />
+    <link rel="canonical" href="https://wankaelements.cl/" />
+    <meta name="theme-color" content="#111315" />
+
+    <!-- Fuentes self-hosted: la display se precarga (título del hero). -->
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-opsz.a79fdb52d4.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/inter-tight-wght.77fefe8ca1.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Poster del hero: es el LCP. -->
+    <link rel="preload" href="assets/img/hero-poster-2400.765a46c248.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="stylesheet" href="assets/estilos.fc724105fe.css" />
+
+    <!-- Íconos y manifest -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:site_name" content="Wanka Elements" />
+    <meta property="og:url" content="https://wankaelements.cl/" />
+    <meta property="og:title" content="Wanka Elements | Energía solar, eólica, agua y biomasa off-grid en Chile" />
+    <meta
+      property="og:description"
+      content="Diseñamos sistemas autosuficientes de energía y agua para proyectos donde no llega la red. Evaluación de factibilidad sin costo."
+    />
+    <meta property="og:image" content="https://wankaelements.cl/assets/img/og-wanka.13aeb622c3.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Casa con techo solar, rotor eólico y estanque sobre una isla flotante entre las nubes" />
+    <meta property="og:logo" content="https://wankaelements.cl/icon-512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Wanka Elements | Energía off-grid en Chile" />
+    <meta
+      name="twitter:description"
+      content="Sistemas autosuficientes de energía y agua para proyectos donde no llega la red. Evaluación de factibilidad sin costo."
+    />
+    <meta name="twitter:image" content="https://wankaelements.cl/assets/img/og-wanka.13aeb622c3.jpg" />
+    <meta name="twitter:image:alt" content="Casa con techo solar, rotor eólico y estanque sobre una isla flotante entre las nubes" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://wankaelements.cl/#empresa",
+        "name": "Wanka Elements",
+        "legalName": "Sociedad ERNC y Tecnologías Sustentables Elements SpA",
+        "description": "Sistemas autosuficientes de energía y agua: solar, eólica, agua sin cloro y biomasa, para proyectos donde no llega la red.",
+        "url": "https://wankaelements.cl/",
+        "logo": "https://wankaelements.cl/icon-512.png",
+        "image": "https://wankaelements.cl/assets/img/og-wanka.13aeb622c3.jpg",
+        "telephone": "+56992533732",
+        "email": "francisco@wanka.cl",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "La Capitanía 80, Of. 108",
+          "addressLocality": "Las Condes",
+          "addressRegion": "Región Metropolitana",
+          "addressCountry": "CL"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ],
+        "areaServed": { "@type": "Country", "name": "Chile" }
+      }
+    </script>
+    <script src="assets/main.fbb2b4d93f.js" defer></script>
+    
+  </head>
+  <body>
+    <a
+      href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[80] focus:rounded-full focus:bg-sol focus:px-4 focus:py-2 focus:text-basalto"
+      >Saltar al contenido</a
+    >
+
+    <!-- NAV -->
+    <header
+      id="cabecera"
+      class="cabecera fixed inset-x-0 top-0 z-50 box-border flex h-[72px] items-center justify-between gap-6 px-[34px]"
+    >
+      <a href="#top" class="flex items-center gap-2.5" aria-label="Wanka Elements, ir al inicio">
+        <span class="flex h-6 w-3.5 flex-col overflow-hidden rounded-[7px]" aria-hidden="true">
+          <span class="flex-1 bg-sol"></span><span class="flex-1 bg-agua"></span><span class="flex-1 bg-viento"></span
+          ><span class="flex-1 bg-biomasa"></span>
+        </span>
+        <span class="font-display text-[26px] leading-none font-bold tracking-[-0.04em]" aria-hidden="true">wanka</span>
+      </a>
+      <nav
+        aria-label="Principal"
+        class="flex items-center gap-3.5 font-mono text-[11.5px] font-medium tracking-[.14em] compacto:hidden"
+      >
+        <a href="#soluciones" class="subrayado-el px-0.5 py-1.5 whitespace-nowrap">SOLUCIONES</a>
+        <span class="opacity-50" aria-hidden="true">·</span>
+        <a href="#como" class="subrayado-el px-0.5 py-1.5 whitespace-nowrap">CÓMO TRABAJAMOS</a>
+        <span class="opacity-50" aria-hidden="true">·</span>
+        <a href="#nosotros" class="subrayado-el px-0.5 py-1.5 whitespace-nowrap">NOSOTROS</a>
+        <span class="opacity-50" aria-hidden="true">·</span>
+        <a href="#contacto" class="subrayado-el px-0.5 py-1.5 whitespace-nowrap">CONTACTO</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <a
+          href="#evaluar"
+          data-evaluar
+          class="btn-sol h-11 px-5 text-[15px] whitespace-nowrap movil:h-10 movil:px-3.5 movil:text-[13px]"
+          >Evaluar mi proyecto</a
+        >
+        <button
+          type="button"
+          id="boton-menu"
+          aria-label="Menú"
+          aria-expanded="false"
+          aria-controls="menu-movil"
+          class="hidden size-10 flex-col items-center justify-center gap-[5px] rounded-full border border-current bg-transparent p-0 text-inherit compacto:flex"
+        >
+          <span class="h-[1.5px] w-3.5 bg-current"></span><span class="h-[1.5px] w-3.5 bg-current"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MENÚ MÓVIL -->
+    <div
+      id="menu-movil"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menú"
+      hidden
+      class="vidrio-menu fixed inset-0 z-[60] box-border flex flex-col justify-between bg-[rgba(17,19,21,.62)] px-[34px] pt-6 pb-10 text-piedra backdrop-blur-[14px] backdrop-saturate-[1.2] [-webkit-backdrop-filter:blur(14px)_saturate(1.2)] [&[hidden]]:hidden"
+    >
+      <div class="flex justify-end">
+        <button
+          type="button"
+          data-cerrar-menu
+          class="h-10 rounded-full border border-[rgba(255,255,255,.22)] bg-[rgba(243,238,230,.14)] px-4 font-mono text-[11px] tracking-[.14em] text-piedra"
+        >
+          CERRAR
+        </button>
+      </div>
+      <nav aria-label="Menú móvil" class="flex flex-col gap-3.5 font-display text-[40px] leading-[1.1] font-semibold tracking-[-0.035em]">
+        <a href="#soluciones" data-cerrar-menu>Soluciones</a>
+        <a href="#como" data-cerrar-menu>Cómo trabajamos</a>
+        <a href="#nosotros" data-cerrar-menu>Nosotros</a>
+        <a href="#contacto" data-cerrar-menu>Contacto</a>
+      </nav>
+      <a href="#evaluar" data-cerrar-menu data-evaluar class="btn-sol h-[54px]">Evaluar mi proyecto</a>
+    </div>
+
+    <main id="contenido">
+      <!-- HERO -->
+      <section id="top" aria-label="Inicio" class="relative h-[220vh] bg-basalto movil:h-[160vh]">
+        <div class="sticky top-0 h-[100svh] overflow-hidden">
+          <div id="hero-media" class="hero-media">
+            <video
+              id="hero-video"
+              autoplay
+              muted
+              playsinline
+              loop
+              preload="metadata"
+              poster="assets/img/hero-poster-2400.765a46c248.webp"
+              width="1672"
+              height="941"
+              aria-hidden="true"
+              tabindex="-1"
+              class="absolute inset-0 block size-full object-cover"
+            >
+              <source src="assets/video/hero-pp-720.e126bb7c0e.webm" type='video/webm; codecs="vp9"' media="(max-width: 819px) and (prefers-reduced-motion: no-preference)" />
+              <source src="assets/video/hero-pp-720.4e7461d5ed.mp4" type="video/mp4" media="(max-width: 819px) and (prefers-reduced-motion: no-preference)" />
+              <source src="assets/video/hero-pp-1080.7c4e52803d.webm" type='video/webm; codecs="vp9"' media="(prefers-reduced-motion: no-preference)" />
+              <source src="assets/video/hero-pp-1080.bfcbe02c22.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)" />
+            </video>
+
+            <!-- Hotspots: posición relativa a la imagen (1672×941). -->
+            <div data-hotspot="sol" class="absolute z-[3] size-0" style="left: 75%; top: 36.5%; transform: scale(0)">
+              <button type="button" class="hotspot-btn absolute -top-[11px] -left-[11px] flex size-[22px] items-center justify-center rounded-full border-0 bg-sol p-0" aria-expanded="false" aria-controls="hs-sol-dato" aria-label="SOL: Techo solar integrado">
+                <span class="pointer-events-none absolute inset-0 animate-[wk-ping_2.4s_cubic-bezier(.2,.8,.2,1)_infinite] rounded-full bg-sol"></span>
+                <span class="mas relative font-mono text-[15px] leading-none font-semibold text-basalto">+</span>
+              </button>
+              <div class="vidrio absolute -top-[17px] left-[22px] rounded px-[11px] py-2 font-mono text-[11px] leading-[1.45] font-medium tracking-[.14em] whitespace-nowrap text-piedra [text-shadow:0_1px_2px_rgba(0,0,0,.25)]">
+                <div class="text-sol">SOL</div>
+                <div class="tracking-[.04em]">Techo solar integrado</div>
+                <div class="desplegable"><div><div id="hs-sol-dato" class="mt-1.5 border-t border-[rgba(255,255,255,.22)] pt-1.5 tracking-[.04em] opacity-90">Thin-film CIGS: rinde con nubes y sombra</div></div></div>
+              </div>
+            </div>
+            <div data-hotspot="viento" class="absolute z-[3] size-0 movil:hidden" style="left: 47.2%; top: 31%; transform: scale(0)">
+              <button type="button" class="hotspot-btn absolute -top-[11px] -left-[11px] flex size-[22px] items-center justify-center rounded-full border-0 bg-viento p-0" aria-expanded="false" aria-controls="hs-viento-dato" aria-label="VIENTO: Rotor de bajo ruido">
+                <span class="pointer-events-none absolute inset-0 animate-[wk-ping_2.4s_cubic-bezier(.2,.8,.2,1)_infinite] rounded-full bg-viento"></span>
+                <span class="mas relative font-mono text-[15px] leading-none font-semibold text-basalto">+</span>
+              </button>
+              <div class="vidrio absolute -top-[17px] right-[22px] rounded px-[11px] py-2 font-mono text-[11px] leading-[1.45] font-medium tracking-[.14em] whitespace-nowrap text-piedra [text-shadow:0_1px_2px_rgba(0,0,0,.25)]">
+                <div class="text-viento">VIENTO</div>
+                <div class="tracking-[.04em]">Rotor de bajo ruido</div>
+                <div class="desplegable"><div><div id="hs-viento-dato" class="mt-1.5 border-t border-[rgba(255,255,255,.22)] pt-1.5 tracking-[.04em] opacity-90">Genera de noche y con el día nublado</div></div></div>
+              </div>
+            </div>
+            <div data-hotspot="agua" class="absolute z-[3] size-0" style="left: 55%; top: 45%; transform: scale(0)">
+              <button type="button" class="hotspot-btn absolute -top-[11px] -left-[11px] flex size-[22px] items-center justify-center rounded-full border-0 bg-agua p-0" aria-expanded="false" aria-controls="hs-agua-dato" aria-label="AGUA: Bombeo solar sin cloro">
+                <span class="pointer-events-none absolute inset-0 animate-[wk-ping_2.4s_cubic-bezier(.2,.8,.2,1)_infinite] rounded-full bg-agua"></span>
+                <span class="mas relative font-mono text-[15px] leading-none font-semibold text-basalto">+</span>
+              </button>
+              <div class="vidrio absolute -top-[17px] right-[22px] rounded px-[11px] py-2 font-mono text-[11px] leading-[1.45] font-medium tracking-[.14em] whitespace-nowrap text-piedra [text-shadow:0_1px_2px_rgba(0,0,0,.25)]">
+                <div class="text-agua">AGUA</div>
+                <div class="tracking-[.04em]">Bombeo solar sin cloro</div>
+                <div class="desplegable"><div><div id="hs-agua-dato" class="mt-1.5 border-t border-[rgba(255,255,255,.22)] pt-1.5 tracking-[.04em] opacity-90">Esterilización UV, cero emisiones</div></div></div>
+              </div>
+            </div>
+            <div data-hotspot="biomasa" class="absolute z-[3] size-0 movil:hidden" style="left: 69.7%; top: 29.5%; transform: scale(0)">
+              <button type="button" class="hotspot-btn absolute -top-[11px] -left-[11px] flex size-[22px] items-center justify-center rounded-full border-0 bg-biomasa p-0" aria-expanded="false" aria-controls="hs-biomasa-dato" aria-label="BIOMASA: Pellet 3 en 1">
+                <span class="pointer-events-none absolute inset-0 animate-[wk-ping_2.4s_cubic-bezier(.2,.8,.2,1)_infinite] rounded-full bg-biomasa"></span>
+                <span class="mas relative font-mono text-[15px] leading-none font-semibold text-basalto">+</span>
+              </button>
+              <div class="vidrio absolute -top-[17px] right-[22px] rounded px-[11px] py-2 font-mono text-[11px] leading-[1.45] font-medium tracking-[.14em] whitespace-nowrap text-piedra [text-shadow:0_1px_2px_rgba(0,0,0,.25)]">
+                <div class="text-biomasa">BIOMASA</div>
+                <div class="tracking-[.04em]">Pellet 3 en 1</div>
+                <div class="desplegable"><div><div id="hs-biomasa-dato" class="mt-1.5 border-t border-[rgba(255,255,255,.22)] pt-1.5 tracking-[.04em] opacity-90">Calefacción, cocina y agua caliente</div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom_right,rgba(17,19,21,.45),rgba(17,19,21,0)_45%)]"></div>
+          <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,rgba(17,19,21,.32),rgba(17,19,21,0)_26%)]"></div>
+          <div id="hero-veladura" aria-hidden="true" class="veladura pointer-events-none absolute inset-0"></div>
+
+          <div
+            id="hero-texto"
+            class="absolute top-[18vh] right-[34px] left-[34px] z-[4] max-w-[min(920px,50vw)] text-piedra will-change-[transform,filter,opacity] corto:top-[13vh] ajustado:max-w-[min(560px,38vw)] movil:max-w-none"
+          >
+            <div class="eyebrow">SOL · AGUA · VIENTO · BIOMASA</div>
+            <h1
+              class="mt-[22px] mb-0 font-display text-[clamp(48px,7vw,112px)] leading-[.92] font-bold tracking-[-0.04em] text-piedra ajustado:text-[clamp(40px,5vw,80px)] movil:text-[clamp(40px,11vw,56px)]"
+            >
+              <span class="block overflow-hidden pb-[.08em]"><span class="entra-titulo block">Construye donde no llega la red.</span></span>
+            </h1>
+            <p class="entra-bajada mt-[22px] mb-0 max-w-[520px] text-[19px] leading-normal text-pretty text-[rgba(243,238,230,.8)] ajustado:text-[17px]">
+              Diseñamos sistemas solares, eólicos, de agua y biomasa para que casas, lodges, campos y comercios funcionen por su cuenta. Desde la factibilidad hasta el último enchufe.
+            </p>
+            <div class="entra-botones mt-8 flex flex-wrap items-center gap-7">
+              <a href="#evaluar" data-evaluar class="btn-sol box-border h-[52px] px-[26px] text-base movil:w-full">Evaluar mi proyecto</a>
+              <a
+                href="#soluciones"
+                class="inline-block border-b border-[rgba(243,238,230,.8)] pb-[3px] text-base font-medium text-piedra transition-[border-color] duration-300 ajustado:hidden movil:hidden puntero:hover:border-b-[var(--el)]"
+                >Ver soluciones</a
+              >
+            </div>
+          </div>
+
+          <div id="niebla" aria-hidden="true" class="niebla pointer-events-none absolute top-0 bottom-0 left-0 z-[5] w-[min(88vw,1180px)] opacity-0" style="transform: translateX(-100%)"></div>
+          <p
+            id="niebla-texto"
+            class="pointer-events-none absolute top-1/2 right-[34px] left-[34px] z-[6] m-0 max-w-[720px] -translate-y-1/2 font-display text-[clamp(24px,2.9vw,42px)] leading-[1.12] font-semibold tracking-[-0.03em] text-pretty text-basalto opacity-0 [text-shadow:0_0_18px_#fff,0_0_36px_rgba(255,255,255,.9)]"
+          >
+            Los terrenos con las mejores vistas de Chile suelen estar lejos de todo. Muchas veces, llevar la red eléctrica hasta allá cuesta más que construir, y el proyecto se cae en la factibilidad. No hace falta esperar a que llegue el poste.
+          </p>
+
+          <div
+            id="hero-sello"
+            class="absolute bottom-[34px] left-[34px] z-[4] block border-l-2 border-[var(--el)] pl-3 font-mono text-[11.5px] leading-[1.6] font-medium tracking-[.14em] text-piedra corto-escritorio:hidden"
+          >
+            ENERGÍA, AGUA Y RESIDUOS<br />RESUELTOS EN EL MISMO TERRENO.
+          </div>
+          <div id="hero-cue" aria-hidden="true" class="absolute right-[34px] bottom-[34px] z-[4] flex items-center gap-3 font-mono text-[11px] font-medium tracking-[.14em] text-piedra movil:hidden">
+            <span class="whitespace-nowrap">DESLIZA PARA EXPLORAR</span>
+            <span class="flex size-[34px] items-center justify-center rounded-full border border-[rgba(243,238,230,.6)]"
+              ><span class="block animate-[wk-flecha_1.6s_ease-in-out_infinite] text-[13px]">↓</span></span
+            >
+          </div>
+          <div aria-hidden="true" class="absolute bottom-5 left-1/2 z-[7] h-0.5 w-[120px] -translate-x-1/2 bg-[rgba(243,238,230,.25)]">
+            <div id="hero-barra" class="h-full w-full origin-left bg-[var(--el)]" style="transform: scaleX(0)"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOLUCIÓN -->
+      <section
+        aria-labelledby="t-porque"
+        class="sobre-claro relative z-10 -mt-[20vh] rounded-t-[22px] bg-piedra px-[34px] py-[140px] shadow-[0_-24px_60px_rgba(17,19,21,.18)] movil:py-[88px]"
+      >
+        <div class="mx-auto max-w-[1320px]">
+          <div data-reveal class="max-w-[860px]">
+            <div class="eyebrow">Por qué Wanka</div>
+            <h2 id="t-porque" class="titulo-seccion mt-[22px] mb-0">Tu terreno ya tiene la energía. Nosotros la ordenamos.</h2>
+          </div>
+          <div data-reveal class="mt-[88px] grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-y-12">
+            <div class="border-l border-[rgba(17,19,21,.16)] py-1 pr-8 pl-6">
+              <!-- Número en basalto con marca de color (el color del elemento solo no alcanza AA sobre piedra). -->
+              <div class="flex items-center gap-2 font-mono text-[13px] font-semibold tracking-[.14em] text-basalto"><span aria-hidden="true" class="size-2 rounded-[2px] bg-[var(--el)]"></span>01</div>
+              <h3 class="mt-[18px] mb-0 font-display text-2xl leading-[1.1] font-semibold tracking-[-0.02em]">Factibilidad desde el día uno.</h3>
+              <p class="mt-3 mb-0 text-pretty text-texto-2">Medimos el sol, el viento y el agua del terreno antes de diseñar nada.</p>
+            </div>
+            <div class="border-l border-[rgba(17,19,21,.16)] py-1 pr-8 pl-6">
+              <div class="flex items-center gap-2 font-mono text-[13px] font-semibold tracking-[.14em] text-basalto"><span aria-hidden="true" class="size-2 rounded-[2px] bg-[var(--el)]"></span>02</div>
+              <h3 class="mt-[18px] mb-0 font-display text-2xl leading-[1.1] font-semibold tracking-[-0.02em]">Un sistema, cuatro elementos.</h3>
+              <p class="mt-3 mb-0 text-pretty text-texto-2">Solar, eólica, agua y biomasa integradas, con gestión remota por WiFi.</p>
+            </div>
+            <div class="border-l border-[rgba(17,19,21,.16)] py-1 pr-8 pl-6">
+              <div class="flex items-center gap-2 font-mono text-[13px] font-semibold tracking-[.14em] text-basalto"><span aria-hidden="true" class="size-2 rounded-[2px] bg-[var(--el)]"></span>03</div>
+              <h3 class="mt-[18px] mb-0 font-display text-2xl leading-[1.1] font-semibold tracking-[-0.02em]">Sin pagarlo todo de una.</h3>
+              <p class="mt-3 mb-0 text-pretty text-texto-2">Puedes comprar, financiar o pagar solo la energía que usas (PPA). Además te asesoramos en fondos y subsidios.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOLUCIONES -->
+      <section id="soluciones" aria-labelledby="t-soluciones" class="relative z-10 bg-basalto px-[34px] py-[140px] text-piedra movil:py-[88px]">
+        <div class="mx-auto max-w-[1320px]">
+          <h2 id="t-soluciones" data-reveal class="titulo-seccion m-0 text-piedra">Cuatro elementos. Un solo sistema.</h2>
+          <div data-reveal class="mt-12">
+            <div role="group" aria-label="Elegir elemento" class="vidrio-oscuro grid grid-cols-4 gap-1.5 rounded-2xl p-1.5 movil:grid-cols-2">
+              <button type="button" class="sel-btn relative h-[86px] overflow-hidden rounded-xl border-0 bg-transparent px-[18px] text-left" data-el="sol" aria-pressed="true" aria-controls="panel-elemento">
+                <span class="relleno absolute inset-0 rounded-xl bg-sol shadow-[inset_0_1px_0_rgba(255,255,255,.55),inset_0_0_28px_rgba(255,255,255,.35)]"></span>
+                <span class="relative flex flex-col gap-1.5"><span class="nombre font-display text-2xl leading-none font-semibold tracking-[-0.02em]">Sol</span><span class="linea font-mono text-[10.5px] font-medium tracking-[.14em]">ENERGÍA SOLAR</span></span>
+              </button>
+              <button type="button" class="sel-btn relative h-[86px] overflow-hidden rounded-xl border-0 bg-transparent px-[18px] text-left" data-el="agua" aria-pressed="false" aria-controls="panel-elemento">
+                <span class="relleno absolute inset-0 rounded-xl bg-agua shadow-[inset_0_1px_0_rgba(255,255,255,.55),inset_0_0_28px_rgba(255,255,255,.35)]"></span>
+                <span class="relative flex flex-col gap-1.5"><span class="nombre font-display text-2xl leading-none font-semibold tracking-[-0.02em]">Agua</span><span class="linea font-mono text-[10.5px] font-medium tracking-[.14em]">AGUA LIMPIA</span></span>
+              </button>
+              <button type="button" class="sel-btn relative h-[86px] overflow-hidden rounded-xl border-0 bg-transparent px-[18px] text-left" data-el="viento" aria-pressed="false" aria-controls="panel-elemento">
+                <span class="relleno absolute inset-0 rounded-xl bg-viento shadow-[inset_0_1px_0_rgba(255,255,255,.55),inset_0_0_28px_rgba(255,255,255,.35)]"></span>
+                <span class="relative flex flex-col gap-1.5"><span class="nombre font-display text-2xl leading-none font-semibold tracking-[-0.02em]">Viento</span><span class="linea font-mono text-[10.5px] font-medium tracking-[.14em]">ENERGÍA EÓLICA</span></span>
+              </button>
+              <button type="button" class="sel-btn relative h-[86px] overflow-hidden rounded-xl border-0 bg-transparent px-[18px] text-left" data-el="biomasa" aria-pressed="false" aria-controls="panel-elemento">
+                <span class="relleno absolute inset-0 rounded-xl bg-biomasa shadow-[inset_0_1px_0_rgba(255,255,255,.55),inset_0_0_28px_rgba(255,255,255,.35)]"></span>
+                <span class="relative flex flex-col gap-1.5"><span class="nombre font-display text-2xl leading-none font-semibold tracking-[-0.02em]">Biomasa</span><span class="linea font-mono text-[10.5px] font-medium tracking-[.14em]">CALOR Y RECICLAJE</span></span>
+              </button>
+            </div>
+
+            <div class="mt-14 grid grid-cols-[repeat(auto-fit,minmax(min(100%,440px),1fr))] items-center gap-16">
+              <div class="relative aspect-square overflow-hidden rounded-[22px] bg-grafito" aria-hidden="true">
+                <div class="recorte" data-recorte="sol" data-activo style="background-position: 87.5% 18%"></div>
+                <div class="recorte" data-recorte="agua" style="background-position: 57.5% 43%"></div>
+                <div class="recorte" data-recorte="viento" style="background-position: 45.8% 14%"></div>
+                <div class="recorte" data-recorte="biomasa" style="background-position: 75.5% 40%"></div>
+                <div id="recorte-etiqueta" class="eyebrow absolute top-[18px] left-[18px]">ENERGÍA SOLAR</div>
+              </div>
+              <div id="panel-elemento" class="panel-el" aria-live="polite">
+                <div data-panel="sol">
+                  <h3 class="m-0 font-display text-[clamp(30px,3.2vw,46px)] leading-none font-semibold tracking-[-0.035em] text-piedra">Energía solar</h3>
+                  <p class="mt-5 mb-0 max-w-[520px] text-[19px] text-pretty text-[rgba(243,238,230,.8)]">Paneles thin-film CIGS integrados a la arquitectura, que rinden bien con nubes y sombra y se limpian con la lluvia.</p>
+                  <ul class="m-0 mt-9 list-none border-b border-[rgba(243,238,230,.14)] p-0">
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Inversores SMA de onda pura</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Baterías de litio ferrofosfato: 98% de eficiencia</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Más de 20 años de garantía</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Operan entre -20 °C y 60 °C</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>On-grid y off-grid</span></li>
+                  </ul>
+                </div>
+                <div data-panel="agua" hidden>
+                  <h3 class="m-0 font-display text-[clamp(30px,3.2vw,46px)] leading-none font-semibold tracking-[-0.035em] text-piedra">Agua limpia</h3>
+                  <p class="mt-5 mb-0 max-w-[520px] text-[19px] text-pretty text-[rgba(243,238,230,.8)]">Agua propia, limpia y sin cloro, movida por el sol.</p>
+                  <ul class="m-0 mt-9 list-none border-b border-[rgba(243,238,230,.14)] p-0">
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Bombeo solar autónomo, cero emisiones</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Pozos perforados y encamisados</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Esterilización UV sin cloro</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Ósmosis inversa y aguas lluvia</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Plantas de tratamiento ecológico</span></li>
+                  </ul>
+                </div>
+                <div data-panel="viento" hidden>
+                  <h3 class="m-0 font-display text-[clamp(30px,3.2vw,46px)] leading-none font-semibold tracking-[-0.035em] text-piedra">Energía eólica</h3>
+                  <p class="mt-5 mb-0 max-w-[520px] text-[19px] text-pretty text-[rgba(243,238,230,.8)]">Complementa al sol cuando el día se nubla o cae la noche.</p>
+                  <ul class="m-0 mt-9 list-none border-b border-[rgba(243,238,230,.14)] p-0">
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Sistema eólico off-grid</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Rotor de bajo ruido y bajo impacto visual</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Baterías LFP con más de 10 años de garantía</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Gestión remota por WiFi</span></li>
+                  </ul>
+                </div>
+                <div data-panel="biomasa" hidden>
+                  <h3 class="m-0 font-display text-[clamp(30px,3.2vw,46px)] leading-none font-semibold tracking-[-0.035em] text-piedra">Calor y reciclaje</h3>
+                  <p class="mt-5 mb-0 max-w-[520px] text-[19px] text-pretty text-[rgba(243,238,230,.8)]">Los desechos del terreno se convierten en calor.</p>
+                  <ul class="m-0 mt-9 list-none border-b border-[rgba(243,238,230,.14)] p-0">
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Calefactor a pellet 3 en 1: calefacción, cocina y agua caliente</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Termo autónomo</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Pellets a partir de desechos forestales</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Trituradoras de plástico y madera</span></li>
+                    <li class="fila-dato flex items-baseline gap-3.5 border-t border-[rgba(243,238,230,.14)] py-[15px] font-mono text-[13px] font-medium tracking-[.02em] text-piedra"><span class="text-[var(--el)]" aria-hidden="true">→</span><span>Parrillas solares</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-reveal
+            class="mt-[88px] flex flex-wrap items-center gap-x-[22px] gap-y-2.5 border-t border-[rgba(243,238,230,.14)] pt-[22px] font-mono text-[11px] font-medium tracking-[.14em] text-[rgba(243,238,230,.62)] uppercase"
+          >
+            <span class="text-[var(--el)]">IT LAB</span><span aria-hidden="true">·</span><span>Baterías de litio y grafeno</span><span aria-hidden="true">·</span><span>Seguimiento solar</span><span aria-hidden="true">·</span><span>E-transport</span><span aria-hidden="true">·</span><span>Impresión 3D y prototipos</span><span aria-hidden="true">·</span><span>Software de gestión</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CÓMO TRABAJAMOS -->
+      <section id="como" aria-labelledby="t-como" class="sobre-claro relative z-10 h-[200vh] bg-piedra movil:h-auto">
+        <div class="sticky top-0 box-border flex h-screen items-center px-[34px] movil:relative movil:h-auto movil:py-[88px]">
+          <div class="mx-auto grid w-full max-w-[1320px] grid-cols-[minmax(0,5fr)_minmax(0,7fr)] items-center gap-[72px] movil:grid-cols-[minmax(0,1fr)]">
+            <div>
+              <h2 id="t-como" class="eyebrow m-0">Cómo trabajamos</h2>
+              <ol class="m-0 mt-9 list-none border-b border-[rgba(17,19,21,.12)] p-0">
+                <li>
+                  <button type="button" class="paso block w-full border-0 border-t border-[rgba(17,19,21,.12)] bg-transparent py-5 text-left text-basalto" data-paso="0" aria-expanded="true">
+                    <span class="flex items-center gap-4"><span class="num box-border flex size-[30px] flex-none items-center justify-center rounded font-mono text-[11px] font-medium tracking-[.06em]">01</span><span class="titulo font-display leading-[1.1] font-semibold tracking-[-0.02em]">Factibilidad</span></span>
+                    <span class="desplegable"><span><span class="mt-3.5 ml-3.5 block max-w-[440px] border-l border-[var(--el)] py-0.5 pl-[31px] text-pretty text-texto-2">Visitamos el terreno y medimos el recurso. Te decimos si conviene antes de que inviertas.</span></span></span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="paso block w-full border-0 border-t border-[rgba(17,19,21,.12)] bg-transparent py-5 text-left text-basalto" data-paso="1" aria-expanded="false">
+                    <span class="flex items-center gap-4"><span class="num box-border flex size-[30px] flex-none items-center justify-center rounded font-mono text-[11px] font-medium tracking-[.06em]">02</span><span class="titulo font-display leading-[1.1] font-semibold tracking-[-0.02em]">Diseño</span></span>
+                    <span class="desplegable"><span><span class="mt-3.5 ml-3.5 block max-w-[440px] border-l border-[var(--el)] py-0.5 pl-[31px] text-pretty text-texto-2">Dimensionamos cada elemento según tu consumo real. Sin equipos de más.</span></span></span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="paso block w-full border-0 border-t border-[rgba(17,19,21,.12)] bg-transparent py-5 text-left text-basalto" data-paso="2" aria-expanded="false">
+                    <span class="flex items-center gap-4"><span class="num box-border flex size-[30px] flex-none items-center justify-center rounded font-mono text-[11px] font-medium tracking-[.06em]">03</span><span class="titulo font-display leading-[1.1] font-semibold tracking-[-0.02em]">Instalación</span></span>
+                    <span class="desplegable"><span><span class="mt-3.5 ml-3.5 block max-w-[440px] border-l border-[var(--el)] py-0.5 pl-[31px] text-pretty text-texto-2">Montaje, puesta en marcha y capacitación en terreno.</span></span></span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="paso block w-full border-0 border-t border-[rgba(17,19,21,.12)] bg-transparent py-5 text-left text-basalto" data-paso="3" aria-expanded="false">
+                    <span class="flex items-center gap-4"><span class="num box-border flex size-[30px] flex-none items-center justify-center rounded font-mono text-[11px] font-medium tracking-[.06em]">04</span><span class="titulo font-display leading-[1.1] font-semibold tracking-[-0.02em]">Monitoreo</span></span>
+                    <span class="desplegable"><span><span class="mt-3.5 ml-3.5 block max-w-[440px] border-l border-[var(--el)] py-0.5 pl-[31px] text-pretty text-texto-2">Ves tu generación y tus baterías desde el celular y te avisamos antes de que algo falle.</span></span></span>
+                  </button>
+                </li>
+              </ol>
+            </div>
+            <div id="como-tarjeta" class="relative h-[min(72vh,720px)] overflow-hidden rounded-[22px] bg-grafito movil:h-[72vw]">
+              <picture>
+                <source type="image/avif" srcset="assets/img/hero-inicio-640.26409a03bb.avif 640w, assets/img/hero-inicio-1024.cf2ea48d9d.avif 1024w, assets/img/hero-inicio-1600.e4cde0f8ef.avif 1600w, assets/img/hero-inicio-2400.765cf782ef.avif 2400w, assets/img/hero-inicio-3840.85b74d2334.avif 3840w" sizes="(width < 820px) 100vw, 60vw" />
+                <source type="image/webp" srcset="assets/img/hero-inicio-640.a6fc350312.webp 640w, assets/img/hero-inicio-1024.da8dedf841.webp 1024w, assets/img/hero-inicio-1600.34cd3f76f8.webp 1600w, assets/img/hero-inicio-2400.0615f84013.webp 2400w, assets/img/hero-inicio-3840.75d9766c03.webp 3840w" sizes="(width < 820px) 100vw, 60vw" />
+                <img
+                  id="como-img"
+                  src="assets/img/hero-inicio-1024.da8dedf841.webp"
+                  width="1672"
+                  height="941"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Isla con sistema Wanka: casa, rotor, estanque y panel solar"
+                  class="absolute inset-0 size-full origin-[62%_50%] object-cover will-change-transform"
+                />
+              </picture>
+              <!-- Indicador ilustrativo (decorativo). -->
+              <div aria-hidden="true" class="vidrio absolute top-[22px] left-[22px] box-border w-[250px] rounded-2xl px-5 pt-[18px] pb-4 text-piedra">
+                <div class="flex items-center justify-between font-mono text-[11px] font-medium tracking-[.14em]"><span>BATERÍA</span><span class="size-2 rounded-full bg-[var(--el)]"></span></div>
+                <div class="mt-2 font-display text-[54px] leading-none font-semibold tracking-[-0.04em]"><span id="como-contador">0</span><span class="ml-1 text-[26px]">%</span></div>
+                <svg viewBox="0 0 210 48" width="100%" height="48" class="mt-3 block overflow-visible">
+                  <defs>
+                    <clipPath id="como-recorte"><rect id="como-recorte-rect" x="-4" y="-4" width="218" height="56" style="transform: scaleX(0); transform-origin: -4px 0" /></clipPath>
+                  </defs>
+                  <polyline clip-path="url(#como-recorte)" points="0,42 18,40 36,41 54,34 72,36 90,28 108,30 126,21 144,23 162,14 180,12 198,6 210,5" fill="none" stroke="var(--el)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        TESTIMONIOS: oculto hasta tener testimonios reales con permiso (los del diseño eran de ejemplo).
+        El bloque original está en fuente/Wanka Landing.dc.html, sección "05 Testimonios".
+      -->
+      <section aria-label="Tecnología" class="sobre-claro relative z-10 border-t border-[rgba(17,19,21,.08)] bg-piedra pt-[96px] pb-[140px] movil:pt-[72px] movil:pb-[88px]">
+        <div data-reveal class="mx-auto box-border max-w-[1320px] px-[34px]">
+          <div class="flex flex-wrap items-baseline gap-x-10 gap-y-3.5 border-t border-[rgba(17,19,21,.12)] pt-6">
+            <span class="mono">TRABAJAMOS CON TECNOLOGÍA DE</span>
+            <span class="flex flex-wrap gap-x-9 gap-y-2.5 font-display text-[22px] font-semibold tracking-[-0.02em] text-gris">
+              <span>SMA</span><span>Victron</span><span>Lorentz</span><span>SimpliPhi</span><span>Stion</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRECIO / EVALUACIÓN -->
+      <section id="evaluar" aria-labelledby="t-evaluar" class="relative z-10 bg-piedra px-[34px] pb-[140px] movil:px-4 movil:pb-[88px]">
+        <div
+          data-reveal
+          class="mx-auto box-border grid max-w-[1320px] grid-cols-[repeat(auto-fit,minmax(min(100%,420px),1fr))] items-end gap-16 rounded-[22px] tarjeta-precio px-[72px] py-[88px] text-piedra movil:px-6 movil:py-12"
+        >
+          <div>
+            <div class="eyebrow">Evaluación</div>
+            <h2 id="t-evaluar" class="titulo-seccion mt-[22px] mb-0 text-piedra">La evaluación va por nuestra cuenta.</h2>
+            <div class="mt-12 flex flex-col gap-2.5">
+              <span class="font-display text-[120px] leading-[.85] font-bold tracking-[-0.05em] text-sol">$0</span>
+              <span class="font-mono text-[11px] font-medium tracking-[.14em] text-[rgba(243,238,230,.75)]">EVALUACIÓN INICIAL DE FACTIBILIDAD</span>
+            </div>
+          </div>
+          <div>
+            <div role="group" aria-label="Modalidad de pago" class="vidrio-oscuro flex gap-[5px] rounded-2xl p-[5px]">
+              <button type="button" class="pago-btn relative h-12 flex-1 overflow-hidden rounded-xl border-0 bg-transparent text-[15px] font-medium" data-pago="comprar" aria-pressed="true" aria-controls="pago-textos">
+                <span class="relleno absolute inset-0 bg-[var(--el)] shadow-[inset_0_1px_0_rgba(255,255,255,.5),inset_0_0_22px_rgba(255,255,255,.3)]"></span><span class="txt relative">Comprar</span>
+              </button>
+              <button type="button" class="pago-btn relative h-12 flex-1 overflow-hidden rounded-xl border-0 bg-transparent text-[15px] font-medium" data-pago="financiar" aria-pressed="false" aria-controls="pago-textos">
+                <span class="relleno absolute inset-0 bg-[var(--el)] shadow-[inset_0_1px_0_rgba(255,255,255,.5),inset_0_0_22px_rgba(255,255,255,.3)]"></span><span class="txt relative">Financiar</span>
+              </button>
+              <button type="button" class="pago-btn relative h-12 flex-1 overflow-hidden rounded-xl border-0 bg-transparent text-[15px] font-medium" data-pago="ppa" aria-pressed="false" aria-controls="pago-textos">
+                <span class="relleno absolute inset-0 bg-[var(--el)] shadow-[inset_0_1px_0_rgba(255,255,255,.5),inset_0_0_22px_rgba(255,255,255,.3)]"></span><span class="txt relative">PPA</span>
+              </button>
+            </div>
+            <div id="pago-textos" class="relative mt-7 min-h-[72px]">
+              <p data-pago-texto="comprar" data-activo class="pago-texto absolute inset-x-0 top-0 m-0 font-display text-[26px] leading-[1.2] font-medium tracking-[-0.02em] text-piedra">El sistema es tuyo desde el día uno.</p>
+              <p data-pago-texto="financiar" aria-hidden="true" class="pago-texto absolute inset-x-0 top-0 m-0 font-display text-[26px] leading-[1.2] font-medium tracking-[-0.02em] text-piedra">Pagas en cuotas mientras ya generas.</p>
+              <p data-pago-texto="ppa" aria-hidden="true" class="pago-texto absolute inset-x-0 top-0 m-0 font-display text-[26px] leading-[1.2] font-medium tracking-[-0.02em] text-piedra">No compras equipos: pagas solo la energía que consumes.</p>
+            </div>
+            <a href="mailto:francisco@wanka.cl?subject=Evaluar%20mi%20proyecto" data-evaluar class="btn-sol mt-7 flex h-[62px] text-lg">Evaluar mi proyecto</a>
+            <a
+              href="https://wa.me/56992533732?text=Hola%2C%20quiero%20evaluar%20mi%20proyecto"
+              target="_blank"
+              rel="noopener"
+              data-evento="whatsapp"
+              class="mt-3 flex h-[52px] items-center justify-center gap-2.5 rounded-full border border-[rgba(243,238,230,.35)] text-base font-medium text-piedra transition-[border-color,transform] duration-[250ms] active:scale-[.98] puntero:hover:border-[var(--el)]"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><use href="#logo-whatsapp" /></svg>
+              Escríbenos por WhatsApp
+            </a>
+            <p class="mt-[18px] mb-0 text-sm text-nota">Precio final según el terreno y el consumo. Te ayudamos a postular a fondos y subsidios.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOSOTROS -->
+      <section id="nosotros" aria-labelledby="t-nosotros" class="sobre-claro relative z-10 bg-piedra px-[34px] pb-[140px] movil:pb-[88px]">
+        <div data-reveal class="mx-auto max-w-[1320px] border-t border-[rgba(17,19,21,.12)] pt-7">
+          <h2 id="t-nosotros" class="mono m-0">NOSOTROS</h2>
+          <ul class="m-0 mt-10 grid list-none grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-x-8 gap-y-10 p-0">
+            <li><div class="font-display text-[26px] leading-[1.1] font-semibold tracking-[-0.025em]">Francisco Rosenthal</div><div class="mono mt-2.5 text-gris">ENERGÍAS RENOVABLES Y TI</div></li>
+            <li><div class="font-display text-[26px] leading-[1.1] font-semibold tracking-[-0.025em]">Ramón Molina</div><div class="mono mt-2.5 text-gris">INGENIERÍA Y EMPRENDIMIENTO</div></li>
+            <li><div class="font-display text-[26px] leading-[1.1] font-semibold tracking-[-0.025em]">Gerardo Ibarra</div><div class="mono mt-2.5 text-gris">DESARROLLO INMOBILIARIO</div></li>
+            <li><div class="font-display text-[26px] leading-[1.1] font-semibold tracking-[-0.025em]">Rodrigo Zañartu</div><div class="mono mt-2.5 text-gris">NEGOCIACIÓN Y ACUERDOS</div></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="relative z-10 overflow-hidden bg-basalto px-[34px] pt-[88px] pb-10 text-piedra">
+      <div class="mx-auto max-w-[1320px]">
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] items-start gap-10">
+          <p class="m-0 font-display text-[clamp(30px,3.4vw,48px)] leading-none font-semibold tracking-[-0.035em]">Energía para un futuro mejor.</p>
+          <address class="flex flex-col gap-2 text-base not-italic text-[rgba(243,238,230,.8)]">
+            <span>La Capitanía 80, Of. 108, Las Condes, Santiago</span>
+            <a href="mailto:francisco@wanka.cl" data-evento="correo" class="subrayado-el self-start text-piedra">francisco@wanka.cl</a>
+            <a href="tel:+56992533732" data-evento="telefono" class="self-start text-piedra puntero:hover:text-sol">+56 9 9253 3732</a>
+            <span>Lunes a viernes, 9:00 a 18:00</span>
+          </address>
+        </div>
+        <div
+          aria-hidden="true"
+          class="mt-[72px] bg-[linear-gradient(180deg,#FFB000_0_25%,#12C2E9_25%_50%,#C4F542_50%_75%,#FF5A1F_75%_100%)] bg-clip-text pb-[.06em] text-center font-display text-[29vw] leading-[.78] font-bold tracking-[-0.06em] whitespace-nowrap text-transparent [-webkit-background-clip:text]"
+        >
+          wanka
+        </div>
+        <div class="mt-8 flex flex-wrap justify-between gap-x-8 gap-y-4 border-t border-[rgba(243,238,230,.14)] pt-[22px] font-mono text-[11px] font-medium tracking-[.14em] text-[rgba(243,238,230,.7)] uppercase">
+          <nav aria-label="Pie de página" class="flex flex-wrap gap-x-7 gap-y-3">
+            <a href="#soluciones" class="puntero:hover:text-piedra">Soluciones</a>
+            <a href="#como" class="puntero:hover:text-piedra">Cómo trabajamos</a>
+            <a href="#nosotros" class="puntero:hover:text-piedra">Nosotros</a>
+            <a href="#contacto" class="puntero:hover:text-piedra">Contacto</a>
+          </nav>
+          <span>© 2026 Wanka Elements</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CTA FIJO EN MÓVIL -->
+    <a
+      id="cta-fijo"
+      href="mailto:francisco@wanka.cl?subject=Evaluar%20mi%20proyecto"
+      data-evaluar
+      class="cta-fijo btn-sol fixed right-4 bottom-[max(16px,env(safe-area-inset-bottom))] left-4 z-40 hidden h-14 text-base shadow-[0_10px_30px_rgba(17,19,21,.25)] movil:flex"
+      tabindex="-1"
+      aria-hidden="true"
+      >Evaluar mi proyecto</a
+    >
+
+    <!-- FORMULARIO: EVALUAR MI PROYECTO -->
+    <dialog id="dialogo-evaluar" aria-labelledby="t-dialogo" class="dialogo m-auto box-border max-h-[calc(100dvh-24px)] w-[min(600px,calc(100vw-24px))] overflow-y-auto rounded-[22px] border border-[rgba(255,255,255,.14)] bg-basalto p-0 text-piedra">
+      <div class="px-7 pt-7 pb-8 movil:px-5">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <div class="eyebrow">Evaluación</div>
+            <h2 id="t-dialogo" class="mt-4 mb-0 font-display text-[clamp(28px,4vw,40px)] leading-none font-semibold tracking-[-0.035em]">Evaluar mi proyecto</h2>
+          </div>
+          <button type="button" data-cerrar-dialogo class="h-10 flex-none rounded-full border border-[rgba(255,255,255,.22)] bg-[rgba(243,238,230,.1)] px-4 font-mono text-[11px] tracking-[.14em] text-piedra">CERRAR</button>
+        </div>
+
+        <form id="form-evaluar" action="https://formspree.io/f/%%FORMSPREE_ID%%" method="POST" novalidate class="mt-7 flex flex-col gap-5">
+          <input type="hidden" name="_subject" value="Evaluar mi proyecto (landing wankaelements.cl)" />
+          <!-- Trampa para bots: las personas no la ven. -->
+          <div class="hidden" aria-hidden="true"><label>No llenar <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
+
+          <div class="grid grid-cols-2 gap-5 movil:grid-cols-1">
+            <div>
+              <label for="f-nombre" class="mono mb-2 block">NOMBRE</label>
+              <input id="f-nombre" name="nombre" type="text" class="campo" autocomplete="name" required aria-describedby="e-nombre" />
+              <p id="e-nombre" class="error-campo mt-1.5 mb-0 text-sm" hidden></p>
+            </div>
+            <div>
+              <label for="f-telefono" class="mono mb-2 block">TELÉFONO</label>
+              <input id="f-telefono" name="telefono" type="tel" class="campo" autocomplete="tel" inputmode="tel" placeholder="+56 9 …" required aria-describedby="e-telefono" />
+              <p id="e-telefono" class="error-campo mt-1.5 mb-0 text-sm" hidden></p>
+            </div>
+          </div>
+          <div>
+            <label for="f-email" class="mono mb-2 block">CORREO</label>
+            <input id="f-email" name="email" type="email" class="campo" autocomplete="email" required aria-describedby="e-email" />
+            <p id="e-email" class="error-campo mt-1.5 mb-0 text-sm" hidden></p>
+          </div>
+          <div>
+            <label for="f-ubicacion" class="mono mb-2 block">COMUNA O UBICACIÓN DEL TERRENO</label>
+            <input id="f-ubicacion" name="ubicacion" type="text" class="campo" autocomplete="address-level2" required aria-describedby="e-ubicacion" />
+            <p id="e-ubicacion" class="error-campo mt-1.5 mb-0 text-sm" hidden></p>
+          </div>
+          <div>
+            <label for="f-tipo" class="mono mb-2 block">TIPO DE PROYECTO</label>
+            <select id="f-tipo" name="tipo_proyecto" class="campo" required aria-describedby="e-tipo">
+              <option value="">Elige una opción</option>
+              <option value="Casa">Casa</option>
+              <option value="Lodge">Lodge</option>
+              <option value="Campo">Campo</option>
+              <option value="Comercio">Comercio</option>
+              <option value="Inmobiliario">Inmobiliario</option>
+            </select>
+            <p id="e-tipo" class="error-campo mt-1.5 mb-0 text-sm" hidden></p>
+          </div>
+          <fieldset class="m-0 border-0 p-0" aria-describedby="e-red">
+            <legend class="mono mb-2 p-0">¿TIENE RED CERCA?</legend>
+            <div class="flex flex-wrap gap-2.5">
+              <label class="opcion-red relative"><input type="radio" name="red_cerca" value="Sí" required /><span>Sí</span></label>
+              <label class="opcion-red relative"><input type="radio" name="red_cerca" value="No" /><span>No</span></label>
+              <label class="opcion-red relative"><input type="radio" name="red_cerca" value="No sé" /><span>No sé</span></label>
+            </div>
+            <p id="e-red" class="error-campo mt-1.5 mb-0 text-sm" hidden></p>
+          </fieldset>
+
+          <p id="form-error" role="alert" class="error-campo m-0 text-[15px]" hidden></p>
+
+          <div class="mt-1 flex flex-col gap-3">
+            <button type="submit" class="btn-sol h-[56px] text-[17px]">Enviar</button>
+            <a
+              href="https://wa.me/56992533732?text=Hola%2C%20quiero%20evaluar%20mi%20proyecto"
+              target="_blank"
+              rel="noopener"
+              data-evento="whatsapp"
+              class="flex h-[52px] items-center justify-center gap-2.5 rounded-full border border-[rgba(243,238,230,.35)] text-base font-medium text-piedra puntero:hover:border-sol"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><use href="#logo-whatsapp" /></svg>
+              Prefiero escribir por WhatsApp
+            </a>
+          </div>
+        </form>
+
+        <div id="form-exito" role="status" tabindex="-1" hidden class="mt-7 outline-none">
+          <p class="m-0 font-display text-[26px] leading-[1.2] font-medium tracking-[-0.02em]">¡Gracias! Recibimos los datos de tu proyecto.</p>
+          <p class="mt-3 mb-0 text-[rgba(243,238,230,.8)]">Te escribiremos para coordinar la evaluación de factibilidad.</p>
+          <button type="button" data-cerrar-dialogo class="btn-sol mt-7 h-[52px] w-full text-base">Volver al sitio</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Logo de WhatsApp (glifo de Simple Icons, CC0) -->
+    <svg width="0" height="0" class="absolute" aria-hidden="true">
+      <symbol id="logo-whatsapp" viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+      </symbol>
+    </svg>
+  </body>
+</html>
